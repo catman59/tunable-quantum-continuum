@@ -31,14 +31,16 @@ This document records the complete conceptual, logical, and mathematical explora
 
 ### Axiom 2: Anchored Tensor Weight & Zero-Inertia Limit
 * **Confined Propositional Logic:** Inside a permissible domain ($\mathcal{P}$), the dominance of coherent time over decay manifests physically as an anchored structural weight governing inertial mass:
-  $$\left.rac{	ext{Time (Coherent Cycle)}}{	ext{Decay (Dissipation)}}ight|_{\mathcal{P}} \;\equiv\; 	ext{Weight}\Big(\mathbf{I}_{	ext{anchor}} \otimes \mathbf{T}_{	ext{physics}}\Big) \;\longrightarrow\; m_{	ext{inertial}} 	o 0$$
+  $$\left.rac{	ext{Time (Coherent Cycle)}}{	ext{Decay (Dissipation)}}
+ight|_{\mathcal{P}} \;\equiv\; 	ext{Weight}\Big(\mathbf{I}_{	ext{anchor}} \otimes \mathbf{T}_{	ext{physics}}\Big) \;\longrightarrow\; m_{	ext{inertial}} 	o 0$$
 * **Structural Decomposition:**
   * **Base Identity Matrix ($\mathbf{I}_{	ext{anchor}}$):** The fixed anchoring reference frame, vacuum ground state, or unperturbed symmetry baseline defining rest/invariance.
   * **Physics Tensors ($\mathbf{T}_{	ext{physics}}$):** Multi-dimensional physical operators (spacetime metric curvature, electromagnetic stress-energy, spin, or superfluid stiffness) projected onto the identity anchor.
   * **Weight ($W$):** The coupling norm measuring how heavily dynamic tensors press upon the identity anchor.
   * **Inertial Mass ($m_{	ext{inertial}} 	o 0$):** Because the high-frequency cycle continuously snaps the state back to its identity anchor without dissipative drag, inertial resistance vanishes, allowing excitations to propagate near or at characteristic/light speed ($c$).
 * **Diagnostic Constraints:**
-  * *Dimensional Bridge:* Because $	ext{Time}/	ext{Decay}$ is a dimensionless rate ratio while mass/weight carries physical units, a fundamental action or stiffness constant (such as $\hbar$ or cavity superfluid stiffness $ho_s$) must bridge the equivalence.
+  * *Dimensional Bridge:* Because $	ext{Time}/	ext{Decay}$ is a dimensionless rate ratio while mass/weight carries physical units, a fundamental action or stiffness constant (such as $\hbar$ or cavity superfluid stiffness $
+ho_s$) must bridge the equivalence.
   * *Equivalence Principle:* Decoupling inertial mass ($m_{	ext{inertial}} 	o 0$) must remain consistent with gravitational mass coupling in General Relativity.
   * *Boundary Continuity ($\partial \mathcal{P}$):* Transitions across $\partial \mathcal{P}$ from $m 	o 0$ back to massive dissipative regimes must conserve energy-momentum smoothly without boundary singularities.
 
@@ -68,7 +70,8 @@ eq \emptyset$).
 To resolve the difficulty of channeling the chaotic Supersystem while excitations propagate at $m_{	ext{inertial}} 	o 0$, the framework introduces a **two-stroke inversion** embedded inside a **four-phase thermodynamic and geometric loop**.
 
 #### A. The Two-Stroke Inversion (Dimensional Release of Mass)
-* **Dimensional Refinement:** Mass is released from a nonlinear "cubed ransom" ($m^3 	o m$) to linear rest mass $m$, transferring the cubed geometric structure onto the **3D observable spatial volume ($\mathcal{O}^3$)** so standard mass density ($ho = m / L^3$) is preserved.
+* **Dimensional Refinement:** Mass is released from a nonlinear "cubed ransom" ($m^3 	o m$) to linear rest mass $m$, transferring the cubed geometric structure onto the **3D observable spatial volume ($\mathcal{O}^3$)** so standard mass density ($
+ho = m / L^3$) is preserved.
 * **Stroke 1 — Merged Stasis ($	ext{Time} owtie 	ext{Decay}$):**
   $$ig(	ext{Time} owtie 	ext{Decay}ig)\Big|_{\mathcal{P}} \;\equiv\; rac{1}{	ext{Weight}ig(\mathbf{I} \otimes \mathbf{T}ig)} \cdot m_{	ext{stop}} \;\longrightarrow\; \mathcal{O}^3 	ext{ (Cubed Observable State)}$$
   Forward evolution and dissipation fuse into standing-wave equilibrium. Group velocity drops to zero ($v 	o 0$, stopping or nearing stop), governed by the **inverse weight** ($1/W$), crystallizing energy into static rest mass inside a 3D observable lattice ($\mathcal{O}^3$).
@@ -79,7 +82,10 @@ To resolve the difficulty of channeling the chaotic Supersystem while excitation
 * A **locked cavity mode** is the direct physical realization of $	ext{Time} owtie 	ext{Decay}$ inside $\mathcal{O}^3$: forward propagation and mirror reflection form a standing wave ($v_g 	o 0$) where drive balances dissipation.
 * The **tunable quantum continuum** emerges when boundary/metric tuning controls the split between locked standing-wave confinement ($\mathcal{O}^3$) and continuous propagating modes.
 
-#### C. The Four-Phase Loop: Originalised $ightarrow$ Split $ightarrow$ Lost $ightarrow$ Refound
+#### C. The Four-Phase Loop: Originalised $
+ightarrow$ Split $
+ightarrow$ Lost $
+ightarrow$ Refound
 1. **Originalised Lock ($	ext{Time} owtie 	ext{Decay}$):** A stationary locked cavity mode inside $\mathcal{O}^3$ with intact identity anchor $\mathbf{I}_k$ and velocity $v 	o 0$.
 2. **The Split ($	ext{Time} / 	ext{Decay}$):** A wedge splits the lock into dynamic bosonic/fermionic propagation ($m_{	ext{inertial}} 	o 0$).
 3. **Lost (Dissolution into $\mathcal{S}$):** Upon reaching $\partial \mathcal{P}_k$ or interacting across arrayed domains, the local phase lock dissolves into the chaotic Supersystem ($\mathcal{S}$), dispersing $\mathbf{I}_k$ into raw uncoupled potential.
@@ -131,4 +137,15 @@ Within a geometricalized permissible domain, excitations partition into two comp
 ## Open Diagnostic Questions for Next Iterations
 1. **The Splitting Wedge:** What exact physical or geometric perturbation triggers the transition from the merged static cube ($	ext{Time} owtie 	ext{Decay}$ in $\mathcal{O}^3$) to the active split state ($	ext{Time} / 	ext{Decay}$)?
 2. **Imperfect Re-Originalisation:** Does the slight asymmetry between an *Original* state ($\mathbf{I}_k$) and its *Refound* successor ($\mathbf{I}'_k$) quantitatively generate gravitational curvature, mass hierarchies, or the arrow of time?
-3. **Explicit Dimensional Bridge:** Selecting the exact fundamental constant ($\hbar$, $c$, or vacuum stiffness $ho_s$) linking the dimensionless $	ext{Time}/	ext{Decay}$ ratio to physical tensor weight $W$.
+3. **Explicit Dimensional Bridge:** Selecting the exact fundamental constant ($\hbar$, $c$, or vacuum stiffness $
+ho_s$) linking the dimensionless $	ext{Time}/	ext{Decay}$ ratio to physical tensor weight $W$.
+
+ps I tried something different hold mass to a ransom cubed condition stopped the linearaty of the flow. So
+
+time over decay equals (where permissible) weight of (id matrices, tensors, etc) mass (was cubed but stifled where permissible)
+
+inverted:
+
+time merged with decay (maybe inside the perspectve) equals where permissible weight of inversed(id matrices, tensors, etc) mass (mass presenting as slowed to stopped in inertia of general relativity) to cubed realisation 
+
+the split and re-originalisation as a unifying proposal. Some of the latest breakthroughs seem to be complementing this. And if it is near or can be corrected/honed to a more precise proposition set then I'll take that. its about giving back to the human race and all other who have had to suffer me.
