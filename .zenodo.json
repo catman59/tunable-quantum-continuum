@@ -1,0 +1,37 @@
+{
+  "title": "Tunable Quantum Continuum: Pole-Zero Spectral Duality, Quantum Geometry, and Room-Temperature Superfluid Stiffness (v3.3)",
+  "version": "v3.3",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Schofield, Chris",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "description": "Version 3.3 of the Tunable Quantum Continuum theoretical blueprint. Introduces formal Schur-complement reduction across the favored/excluded Hilbert boundary (S_in ∩ S_out), integrating pole-zero spectral duality (Setty, arXiv:2612.46822) with Fubini-Study quantum-metric cavity locking to sustain superfluid stiffness above the 300 K BKT melting bound, alongside Layer 5 spectroscopic falsification criteria and reproducible spectral-transfer simulations.",
+  "keywords": [
+    "Quantum Geometry",
+    "Superfluid Stiffness",
+    "Room-Temperature Superconductivity",
+    "Pole-Zero Spectral Duality",
+    "Fubini-Study Metric",
+    "Cavity QED",
+    "SYK Physics",
+    "BKT Transition"
+  ],
+  "license": "CC-BY-4.0",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25788365",
+      "relation": "isNewVersionOf",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:2612.46822",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
